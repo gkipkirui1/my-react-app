@@ -165,15 +165,18 @@ Confirmed:
 
 ### Application Build
 
-(Add screenshot)
+<img width="940" height="575" alt="image" src="https://github.com/user-attachments/assets/38a204e3-12f1-4285-8678-8b6a713341a6" />
+
 
 ### Nginx Verification
 
-(Add screenshot)
+<img width="931" height="144" alt="image" src="https://github.com/user-attachments/assets/8b3eee6b-9cd0-439d-a192-80a207f984e5" />
+
 
 ### React Application
 
-(Add screenshot)
+<img width="941" height="457" alt="image" src="https://github.com/user-attachments/assets/8c19b8a4-07bc-4156-aaa8-b4aff5e68b66" />
+
 
 ---
 
